@@ -16,6 +16,7 @@ export default defineConfig({
     redirects: {
         '/generatingApiKey': `/${env.SITE_BASE}/generating-api-key`,
         '/changingPassword': `/${env.SITE_BASE}/changing-password`,
+        "/welcome/[...slug]": "/[...slug]"
     },
     trailingSlash: 'ignore',
     integrations: [
@@ -27,6 +28,9 @@ export default defineConfig({
                 replacesTitle: true
             },
             favicon: '/nebula.svg',
+            editLink: {
+                baseUrl: 'https://github.com/networkinstitutevu/nebula-welcome/tree/main/',
+            },
             social: [
                 {
                     icon: 'link',

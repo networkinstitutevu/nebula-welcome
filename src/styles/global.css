@@ -76,3 +76,49 @@ button, .sl-button, .sl-button-primary, .sl-button-minimal {
 .sl-button-primary {
   background: var(--sl-color-accent) !important;
 }
+
+/* Card link styling - for clickable cards in the big buttons section */
+.big-buttons-grid {
+  margin: 2rem 0;
+}
+
+.big-buttons-grid .card-link {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  height: 100%;
+  transition: transform 0.3s cubic-bezier(0.4, 0.0, 0.2, 1);
+}
+
+.big-buttons-grid .card {
+  height: 100%;
+  cursor: pointer;
+  padding: 2rem;
+  min-height: 180px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.big-buttons-grid .card-link:hover {
+  transform: translateY(-4px);
+}
+
+.big-buttons-grid .card:hover {
+  border-color: var(--sl-color-accent) !important;
+  box-shadow: 0 16px 48px rgba(0, 0, 0, 0.15) !important;
+}
+
+.highlight-box {
+  position: relative;
+  padding: 1rem;
+  border-radius: 0.5rem;
+  border: 4px solid transparent;
+  border-image: repeating-linear-gradient(45deg, var(--sl-color-accent) 0 25px, transparent 25px 50px) 30 round;
+}
+.highlight-box {
+  border: 4px solid transparent;
+  border-image: repeating-linear-gradient(-45deg, var(--sl-color-accent) 0 50px, transparent 50px 100px) 30 round;
+  padding: 1rem;
+  border-radius: 0.5rem;
+}
